@@ -25,7 +25,7 @@
     "emit-server-schemas": "node ./bin/emit-server-schemas.ts ./dist/api.json"
   },
   "devDependencies": {
-    "@ansanloms/redocly-plugins": "github:ansanloms/redocly-plugins#0.1.0",
+    "@ansanloms/redocly-plugins": "github:ansanloms/redocly-plugins#0.2.0",
     "@ansanloms/textlint-plugin-yaml-keys": "github:ansanloms/textlint-plugin-yaml-keys#0.1.0",
     "@ansanloms/textlint-rule-preset-ansanloms": "github:ansanloms/textlint-rule-preset-ansanloms#0.1.0",
     "@redocly/cli": "2.78.0",
