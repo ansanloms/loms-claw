@@ -26,7 +26,7 @@
   },
   "devDependencies": {
     "@ansanloms/redocly-plugins": "github:ansanloms/redocly-plugins#0.1.0",
-    "@ansanloms/textlint-plugin-yaml-keys": "github:ansanloms/textlint-plugin-yaml-keys#0.1.0",
+    "@ansanloms/textlint-plugin-yaml-keys": "github:ansanloms/textlint-plugin-yaml-keys#0.2.0",
     "@ansanloms/textlint-rule-preset-ansanloms": "github:ansanloms/textlint-rule-preset-ansanloms#0.1.0",
     "@redocly/cli": "2.78.0",
     "@redocly/openapi-core": "2.78.0",
